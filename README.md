@@ -1,0 +1,2 @@
+# latrell-config
+config
